@@ -1,5 +1,7 @@
 # Global Cybersecurity Threat Dataset Analysis (2015–2024)
 
+<img width="2720" height="1536" alt="Canva - download" src="https://github.com/user-attachments/assets/0449f592-8001-4d47-a007-8f7127f4ab1b" />
+
 **A Data Analysis with Excel Project**
 
 An exploratory data analysis of 3,000 recorded incidents from a global cybersecurity dataset, examining attack trends, financial and user impact, geographic and industry exposure, security vulnerabilities, and incident resolution time.
